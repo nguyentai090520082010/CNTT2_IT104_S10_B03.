@@ -1,3 +1,4 @@
+/* 1. Reset & Thiết lập chung */
 * {
   box-sizing: border-box;
 }
@@ -10,7 +11,7 @@ body {
   color: #1c2a36;
   background-color: #f4f7fa;
 }
-
+/* 2. Kiểu chữ & Liên kết */
 h1,
 h2,
 h3 {
@@ -21,7 +22,7 @@ h3 {
 a{
   text-decoration: none;
 }
-
+/* 3. Header & Thanh điều hướng */
 header ul {
   display: flex;
   list-style: none;
@@ -59,7 +60,7 @@ header ul {
   text-decoration: none;
   color: #1f5f8b;
 }
-
+/* 4. Công cụ mua sắm & Giỏ hàng */
 .shop-tools {
   display: flex;
   gap: 16px;
